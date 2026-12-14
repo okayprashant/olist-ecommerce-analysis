@@ -64,7 +64,7 @@ A one-page Power BI dashboard summarises the analysis: headline KPIs, monthly re
 ## Steps to reproduce
 1. Clone the repo and create an environment (Python 3.12 recommended):
    ```
-   git clone https://github.com/eQuaEnoo/olist-ecommerce-analysis.git
+   git clone https://github.com/okayprashant/olist-ecommerce-analysis.git
    cd olist-ecommerce-analysis
    python -m venv .venv
    .venv\Scripts\activate
